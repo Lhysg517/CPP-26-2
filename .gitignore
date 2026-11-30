@@ -4,3 +4,6 @@
 
 .vs/
 .vscode/
+
+!practice/week14/*.exe
+!project/week14_mud_game/**/*.exe
